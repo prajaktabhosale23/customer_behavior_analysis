@@ -10,10 +10,7 @@ The main objective is to extract meaningful insights from the dataset using Pyth
 The project follows a practical data analytics process to transform raw data into meaningful, actionable insights.
 
 ## 📂 Dataset
-
-- **Dataset Name:** [Enter Dataset Name]
 - **Data Format:** CSV
-- **Source:** [Enter Dataset Source]
 - **Description:** The dataset contains information used to perform exploratory data analysis, identify patterns, analyze trends, and generate business insights.
 
 ## 🛠️ Tools & Technologies
@@ -85,12 +82,6 @@ The Power BI dashboard provides a visual representation of the key findings and 
 - Trend and category analysis
 - Data filters and slicers
 - Summary of important insights
-
-**Dashboard Screenshot:**
-
-![Power BI Dashboard](images/dashboard.png)
-
-*Note: Replace the image path with your actual dashboard screenshot.*
 
 ## 🎯 Results & Key Insights
 
